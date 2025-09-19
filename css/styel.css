@@ -1,0 +1,67 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+    body { scroll-behavior: smooth; }
+    .hero {
+      background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+      color: white;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      text-align: center;
+    }
+     .profile-pic img {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+  .profile-pic img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  }
+
+  .social-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #f1f1f1;
+    color: #333;
+    font-size: 28px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  .social-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+
+    .hobby-card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+  }
+  .hobby-card:hover {
+    transform: translateY(-10px) rotateX(3deg) rotateY(3deg);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+  }
+
+
+  .email-btn:hover { background: #dd4b39; color: #fff; }
+  .whatsapp-btn:hover { background: #25D366; color: #fff; }
+  .instagram-btn:hover { background: #E1306C; color: #fff; }
+  .github-btn:hover { background: #333; color: #fff; }
+
+
+
+    .hero h1 { font-size: 3.5rem; font-weight: bold; }
+    .hero p { font-size: 1.3rem; }
+    .section-title { font-size: 2.5rem; font-weight: bold; margin-bottom: 40px; text-align: center; }
+    .card:hover { transform: translateY(-10px); transition: 0.4s; }
+    footer { background: #111; color: white; padding: 20px 0; text-align: center; }
+  
